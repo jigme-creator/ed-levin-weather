@@ -1,0 +1,254 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 :root \{\
+  --bg: #050816;\
+  --bg-alt: #0f172a;\
+  --card-bg: #020617;\
+  --accent: #22c55e;\
+  --accent-warn: #eab308;\
+  --accent-bad: #ef4444;\
+  --text: #e5e7eb;\
+  --muted: #9ca3af;\
+  --border: #1f2937;\
+  --radius: 10px;\
+  --shadow: 0 10px 25px rgba(0,0,0,0.45);\
+\}\
+\
+*,\
+*::before,\
+*::after \{\
+  box-sizing: border-box;\
+\}\
+\
+body \{\
+  margin: 0;\
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",\
+    "Segoe UI", sans-serif;\
+  background: radial-gradient(circle at top, #0b1220, #020617 40%, #000000);\
+  color: var(--text);\
+  min-height: 100vh;\
+\}\
+\
+.site-header \{\
+  padding: 1.5rem 1.25rem 0.5rem;\
+  text-align: center;\
+\}\
+\
+.site-header h1 \{\
+  margin: 0;\
+  font-size: 1.7rem;\
+  letter-spacing: 0.04em;\
+\}\
+\
+.tagline \{\
+  margin: 0.35rem 0 0;\
+  font-size: 0.9rem;\
+  color: var(--muted);\
+\}\
+\
+.container \{\
+  max-width: 1100px;\
+  margin: 0 auto;\
+  padding: 1rem 1.25rem 2.5rem;\
+\}\
+\
+.cards \{\
+  display: grid;\
+  grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 2fr);\
+  gap: 1rem;\
+\}\
+\
+@media (max-width: 900px) \{\
+  .cards \{\
+    grid-template-columns: minmax(0, 1fr);\
+  \}\
+\}\
+\
+.card \{\
+  background: linear-gradient(145deg, #020617, #020617 60%, #020617);\
+  border-radius: var(--radius);\
+  border: 1px solid var(--border);\
+  box-shadow: var(--shadow);\
+  padding: 0.9rem 1rem 1rem;\
+\}\
+\
+.card h2 \{\
+  margin: 0 0 0.5rem;\
+  font-size: 1rem;\
+  text-transform: uppercase;\
+  letter-spacing: 0.08em;\
+  color: var(--muted);\
+\}\
+\
+.card-main \{\
+  display: flex;\
+  justify-content: space-between;\
+  gap: 0.75rem;\
+  align-items: center;\
+\}\
+\
+.temp-block \{\
+  flex: 1 1 auto;\
+\}\
+\
+.temp-range \{\
+  font-size: 1.3rem;\
+  font-weight: 600;\
+\}\
+\
+.summary \{\
+  font-size: 0.9rem;\
+  color: var(--muted);\
+  margin-top: 0.25rem;\
+\}\
+\
+.wind-block \{\
+  flex: 0 0 auto;\
+  font-size: 0.85rem;\
+  text-align: right;\
+\}\
+\
+.wind-block div \{\
+  margin-bottom: 0.15rem;\
+\}\
+\
+.flyable-badge \{\
+  display: inline-block;\
+  margin-top: 0.3rem;\
+  padding: 0.15rem 0.5rem;\
+  border-radius: 999px;\
+  font-size: 0.75rem;\
+  font-weight: 600;\
+  text-transform: uppercase;\
+  letter-spacing: 0.08em;\
+  background: #111827;\
+  border: 1px solid var(--border);\
+\}\
+\
+.hourly-list \{\
+  display: grid;\
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));\
+  gap: 0.4rem;\
+  margin-top: 0.5rem;\
+  max-height: 260px;\
+  overflow-y: auto;\
+\}\
+\
+.hour \{\
+  background: #020617;\
+  border-radius: 8px;\
+  border: 1px solid var(--border);\
+  padding: 0.4rem 0.45rem;\
+  font-size: 0.8rem;\
+\}\
+\
+.hour-label \{\
+  font-weight: 500;\
+  margin-bottom: 0.15rem;\
+\}\
+\
+.hour-temp \{\
+  font-size: 0.85rem;\
+\}\
+\
+.hour-wind \{\
+  margin-top: 0.2rem;\
+  color: var(--muted);\
+\}\
+\
+.hour-wind span \{\
+  display: block;\
+\}\
+\
+.hour-flyable \{\
+  margin-top: 0.25rem;\
+  font-size: 0.75rem;\
+  padding: 0.05rem 0.35rem;\
+  border-radius: 999px;\
+  display: inline-block;\
+  border: 1px solid var(--border);\
+\}\
+\
+.days-list \{\
+  display: grid;\
+  grid-template-columns: repeat(auto-fit, minmax(95px, 1fr));\
+  gap: 0.4rem;\
+  margin-top: 0.5rem;\
+\}\
+\
+.day \{\
+  background: #020617;\
+  border-radius: 8px;\
+  border: 1px solid var(--border);\
+  padding: 0.4rem 0.45rem;\
+  font-size: 0.8rem;\
+\}\
+\
+.day-name \{\
+  font-weight: 500;\
+  margin-bottom: 0.15rem;\
+\}\
+\
+.day-temp \{\
+  font-size: 0.85rem;\
+\}\
+\
+.day-summary \{\
+  margin-top: 0.2rem;\
+  color: var(--muted);\
+\}\
+\
+.day-wind \{\
+  margin-top: 0.2rem;\
+  color: var(--muted);\
+\}\
+\
+.badge-good \{\
+  color: #bbf7d0;\
+  background: rgba(22, 163, 74, 0.2);\
+  border-color: var(--accent);\
+\}\
+\
+.badge-ok \{\
+  color: #fef3c7;\
+  background: rgba(234, 179, 8, 0.15);\
+  border-color: var(--accent-warn);\
+\}\
+\
+.badge-bad \{\
+  color: #fee2e2;\
+  background: rgba(220, 38, 38, 0.18);\
+  border-color: var(--accent-bad);\
+\}\
+\
+.notes \{\
+  margin-top: 1.5rem;\
+\}\
+\
+.notes h2 \{\
+  font-size: 0.95rem;\
+  letter-spacing: 0.08em;\
+  text-transform: uppercase;\
+  color: var(--muted);\
+  margin-bottom: 0.4rem;\
+\}\
+\
+.notes ul \{\
+  margin: 0.2rem 0 0;\
+  padding-left: 1.1rem;\
+  font-size: 0.85rem;\
+  color: var(--muted);\
+\}\
+\
+.site-footer \{\
+  padding: 0.7rem 1.2rem 1.2rem;\
+  text-align: center;\
+  font-size: 0.8rem;\
+  color: var(--muted);\
+\}\
+}
